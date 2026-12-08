@@ -155,7 +155,7 @@
         const {error} = await client.auth.signInWithPassword({email,password});
         if (error) throw error;
       } else {
-        const {data,error} = await client.auth.signUp({email,password,options:{emailRedirectTo:location.href.split('#')[0]}});
+        const {data,error} = await client.auth.signUp({email,password,options:{}});
         if (error) throw error;
         if (!data.session) setMessage('اتعمل الحساب. افتح رسالة التأكيد في بريدك، وبعدها ارجع وسجّل الدخول.');
       }
